@@ -4,6 +4,10 @@
 
 ![Como o TAF funciona](img/como-funciona.webp)
 
+> 🌐 **Site oficial:** https://juliocamposmachado.github.io/taf-tatuape-audio-format/
+
+![Comparação de tamanhos: WAV, FLAC, MP3 e TAF](img/comparacao-tamanhos.png)
+
 O TAF guarda música como uma partitura digital — nota, momento, duração,
 volume e timbre — em vez de 44.100 amostras por segundo. O tocador
 reconstrói a onda por síntese no momento da reprodução.
