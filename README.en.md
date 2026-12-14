@@ -2,6 +2,8 @@
 
 **Audio as instructions: the score instead of the waveform.**
 
+> 🎼 **MP3 stores the concert recording. TAF stores the score — and the device becomes the musician who plays it live. That is why the file is dozens of times smaller: a score weighs grams, a recording weighs kilos.**
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 > Documentação completa em português: [README.md](README.md)

@@ -2,6 +2,8 @@
 
 **Áudio por instruções: a partitura em vez da onda.**
 
+> 🎼 **O MP3 guarda a gravação do concerto. O TAF guarda a partitura — e o aparelho vira o músico que toca na hora. Por isso o arquivo é dezenas de vezes menor: partitura pesa gramas, gravação pesa quilos.**
+
 [![Licença: MIT](https://img.shields.io/badge/licença-MIT-green.svg)](LICENSE)
 [![Status: parte 1 publicada · parte 2 em desenvolvimento](https://img.shields.io/badge/status-parte%201%20publicada%20·%20parte%202%20em%20desenvolvimento-blue.svg)](#estado-do-projeto)
 [![Demo ouvível](https://img.shields.io/badge/demo-ouvir%20no%20navegador-orange.svg)](https://juliocamposmachado.github.io/taf-tatuape-audio-format/)
