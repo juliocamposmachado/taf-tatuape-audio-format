@@ -40,6 +40,14 @@ instrumento. O MIDI fez isso nos anos 80 com timbres pobres; o TAF nasce
 com síntese moderna e um caminho híbrido (partitura + resíduo de áudio
 real onde a partitura não alcança: voz, texturas).
 
+## Contribuidores
+
+- **Julio Cesar Campos Machado** — idealizador e co-criador ([@juliocamposmachado](https://github.com/juliocamposmachado))
+- **Muse (Meta AI)** — co-criadora: engenharia do formato, tocador, testes, site e documentação, em colaboração com o Julio
+
+Contribuições da comunidade são bem-vindas: abra uma *issue*, participe das
+*Discussions* ou envie um *pull request*.
+
 ## Como usar
 
 ![Como usar o TAF](img/como-usar.webp)
