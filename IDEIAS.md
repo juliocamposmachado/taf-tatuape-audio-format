@@ -29,6 +29,31 @@ guardar a partitura (nota, momento, duração, volume, timbre) em vez de
 - Arquivos publicados para revisão: README com imagens, tocador, demo e este diário.
 - Lançamento nas redes só depois da revisão do Julio.
 
+### 2026-12-14 — Parte 2: voz falada por instruções + binário limpo
+- Julio pediu: "a gente fez com a parte de instrumento... fazer com a parte
+  da fala também... a limpeza do binário". Protótipo em `parte2-voz/`.
+- Análise da fala (16 kHz, quadros de 25 ms a cada 10 ms): F0 por
+  autocorrelação, classe (vozeado/misto/fricativo/silêncio), formantes
+  F1–F4 rastreados (LPC + Viterbi) e polos do trato vocal (raízes LPC).
+  Descoberta medida: só os 4 formantes não dão inteligibilidade (WER 1,0);
+  os polos complementares + polos reais são o que torna a fala reconhecível.
+- Síntese fonte-filtro: impulsos/ruído → filtro dos polos do segmento →
+  de-ênfase; ganho por tick segue a energia guardada.
+- Binário limpo `TAF2`: cabeçalho mínimo, F0 em cents (5), polos em mel
+  (6), larguras de banda em escala log, energia em passos de 0,5 dB,
+  tudo com delta-coding + varint.
+- Medido: demo (frase Piper pt-BR, 5,22 s) = 5.536 bytes (8,48 kbps),
+  30× menor que o WAV, 12× menor que o JSON; WER (Whisper small) 0,188
+  a partir do binário. Voz real (nota de voz, 4,43 s) = 4.674 bytes
+  (8,43 kbps), WER 0,750 — nasais/consoantes ainda fracas (modelo
+  só-polos, sem zeros). Comparação honesta: Opus 8k tem tamanho parecido
+  e WER menor; o TAF2 guarda instruções editáveis, não a onda.
+- Documentação em `parte2-voz/PARTE2.md` + demo ouvível em
+  `parte2-voz/demo-voz.html`. Publicação no site/repo só depois da
+  aprovação do Julio.
+- Próximos passos: zeros nasais, excitação glotal mais natural (jitter/
+  shimmer), F0 início/fim por segmento, contêiner único notas+voz.
+
 ## Backup
 - O histórico do git guarda todas as versões; cópias locais ficam fora do repositório.
 - Regra: toda evolução gera nova entrada neste registro.

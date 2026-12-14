@@ -1,0 +1,76 @@
+{
+ "demo": {
+  "duracao_s": 5.22,
+  "referencia": "Rádio Tatuapé FM, a rádio que toca sozinha, direto de São Paulo para o mundo inteiro.",
+  "fonemas": 68,
+  "f0_ref": 163.7,
+  "v1": {
+   "transcricao": "Ajuda a topete FM a rádio que toca sozinha, direto de São Paulo para o mundo inteiro.",
+   "wer": 0.188,
+   "corr_f0": 0.275,
+   "quadros_vozeados": 338,
+   "mcd_db": 36.76
+  },
+  "v2_json": {
+   "transcricao": "Rádio Tatupeche, Rádio Tipoca Sozinha, Direto de São Paulo, para o Limpe.",
+   "wer": 0.438,
+   "corr_f0": 0.699,
+   "quadros_vozeados": 306,
+   "mcd_db": 54.54
+  },
+  "v2_binario": {
+   "transcricao": "Rádio Tapopeche, a Rádio de Troca Sozinha, direto de São Paulo para o Rio de Janeiro.",
+   "wer": 0.438,
+   "corr_f0": 0.742,
+   "quadros_vozeados": 307,
+   "mcd_db": 54.5
+  },
+  "tamanhos": {
+   "wav_bytes": 167262,
+   "wav_kbps": 256.1,
+   "mp3_32k_bytes": 21537,
+   "mp3_64k_bytes": 42957,
+   "taf2_v1_bytes": 5536,
+   "taf2_v1_kbps": 8.48,
+   "taf2_v2_bytes": 3661,
+   "taf2_v2_kbps": 5.61
+  }
+ },
+ "real": {
+  "duracao_s": 4.43,
+  "referencia": "Não está tocando nada. Põe um som ambiente para a gente ouvir.",
+  "fonemas": 48,
+  "f0_ref": 156.5,
+  "v1": {
+   "transcricao": "Vem, tocando para consumir e ter pra gente ouvir.",
+   "wer": 0.75,
+   "corr_f0": 0.315,
+   "quadros_vozeados": 282,
+   "mcd_db": 38.56
+  },
+  "v2_json": {
+   "transcricao": "e em que a tecana consombe e cheguei de vida.",
+   "wer": 1.0,
+   "corr_f0": 0.72,
+   "quadros_vozeados": 244,
+   "mcd_db": 53.65
+  },
+  "v2_binario": {
+   "transcricao": "Eita Tocana, não sou bicho pra gente ouvir.",
+   "wer": 0.833,
+   "corr_f0": 0.706,
+   "quadros_vozeados": 246,
+   "mcd_db": 53.72
+  },
+  "tamanhos": {
+   "wav_bytes": 141950,
+   "wav_kbps": 256.1,
+   "mp3_32k_bytes": 18369,
+   "mp3_64k_bytes": 36621,
+   "taf2_v1_bytes": 4674,
+   "taf2_v1_kbps": 8.43,
+   "taf2_v2_bytes": 2515,
+   "taf2_v2_kbps": 4.54
+  }
+ }
+}

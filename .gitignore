@@ -1,3 +1,14 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Ambientes e modelos locais (reprodução: ver parte2-voz/PARTE2.md)
+.venv/
+*.onnx
+*.onnx.json
+
+# Pastas de trabalho fora do escopo do repositório público
+divulgacao-2026-12-14/
+livro-composicao-do-som/
+video-explicativo/
+video-marte/

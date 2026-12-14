@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAF Parte 2 — voz falada por instruções | Rádio Tatuapé FM</title>
+<meta name="description" content="Demonstração da Parte 2 do TAF (Tatuape Audio Format): fala guardada como partitura de instruções (F0, formantes, energia) em binário limpo de ~8,5 kbps, reconstruída por síntese fonte-filtro.">
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 860px; padding: 0 1rem; line-height: 1.5; }
+  h1 { font-size: 1.6rem; } h2 { margin-top: 2rem; }
+  .cartao { border: 1px solid #ccc; border-radius: 12px; padding: 1rem 1.2rem; margin: 1rem 0; }
+  audio { width: 100%; margin: .3rem 0 .8rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #ccc; padding: .4rem .6rem; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  .destaque { font-weight: 700; }
+  img { max-width: 100%; border-radius: 8px; }
+  footer { margin-top: 3rem; border-top: 1px solid #ccc; padding-top: 1rem; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>TAF Parte 2 — voz falada por instruções</h1>
+<p>Em vez de guardar 16.000 amostras por segundo, o TAF guarda a
+<strong>partitura da fala</strong>: tom da voz (F0), formantes (a forma da
+boca), energia e tipo de cada trecho. O tocador reconstrói a fala por
+síntese fonte-filtro. Ouça e compare — os números abaixo foram medidos
+nesta máquina, sem arredondar a favor.</p>
+
+<h2>Frase demo (voz sintética Piper, pt-BR)</h2>
+<div class="cartao">
+  <p><em>"Rádio Tatuapé FM, a rádio que toca sozinha, direto de São Paulo
+  para o mundo inteiro."</em></p>
+  <p>Original (WAV 16 kHz, 167.262 bytes):</p>
+  <audio controls src="demo-original-16k.wav"></audio>
+  <p>Reconstruída do <strong>binário TAF2</strong> (5.536 bytes — 8,48 kbps):</p>
+  <audio controls src="demo-reconstruida-binario.wav"></audio>
+  <p>Reconstruída da partitura JSON (antes da quantização do binário):</p>
+  <audio controls src="demo-reconstruida.wav"></audio>
+  <p>Transcrição automática (Whisper) da reconstrução do binário:
+  <em>"ajuda a topete fm a rádio que toca sozinha direto de são paulo para o
+  mundo inteiro"</em> — WER 0,188.</p>
+</div>
+
+<h2>Voz real (nota de voz do Julio)</h2>
+<div class="cartao">
+  <p>Original (WAV 16 kHz, 141.950 bytes):</p>
+  <audio controls src="real-original-16k.wav"></audio>
+  <p>Reconstruída do <strong>binário TAF2</strong> (4.674 bytes — 8,43 kbps):</p>
+  <audio controls src="real-reconstruida-binario.wav"></audio>
+  <p>Reconstruída da partitura JSON:</p>
+  <audio controls src="real-reconstruida.wav"></audio>
+  <p>Transcrição do original: <em>"não está tocando nada, põe um som
+  ambiente para a gente ouvir"</em>. Da reconstrução do binário:
+  <em>"vem tocando para consumir e ter pra gente ouvir"</em> — WER 0,750.
+  Voz real ruidosa é o caso difícil: nasais e consoantes se perdem (ver
+  limitações no PARTE2.md).</p>
+</div>
+
+<h2>Tamanhos medidos (mesma fala)</h2>
+<table>
+  <tr><th>Formato</th><th>Demo (5,22 s)</th><th>Real (4,43 s)</th></tr>
+  <tr><td>WAV 16 kHz 16-bit</td><td>167.262 B · 256 kbps</td><td>141.950 B · 256 kbps</td></tr>
+  <tr><td>JSON ingênuo da partitura</td><td>66.293 B · 101,5 kbps</td><td>54.105 B · 97,6 kbps</td></tr>
+  <tr class="destaque"><td>TAF2 binário</td><td>5.536 B · 8,48 kbps</td><td>4.674 B · 8,43 kbps</td></tr>
+  <tr><td>TAF2 + zlib</td><td>4.324 B · 6,62 kbps</td><td>3.573 B · 6,45 kbps</td></tr>
+  <tr><td>MP3 32k</td><td>21.537 B · 33,0 kbps</td><td>18.369 B · 33,1 kbps</td></tr>
+  <tr><td>Opus 8k</td><td>5.555 B · 8,51 kbps</td><td>4.504 B · 8,13 kbps</td></tr>
+  <tr><td>Opus 16k</td><td>10.599 B · 16,2 kbps</td><td>8.631 B · 15,6 kbps</td></tr>
+</table>
+<p>O TAF2 fica no patamar de tamanho do Opus 8k, mas guarda
+<strong>instruções editáveis</strong> (tom, formantes, energia), não a onda
+comprimida. Inteligibilidade medida por WER do Whisper: demo 0,188
+(Opus 8k: 0,062; Opus 16k: 0,000); real 0,750 (Opus 8k: 0,500).</p>
+
+<h2>Espectrogramas (demo)</h2>
+<img src="diag-final.png" alt="Espectrogramas e formas de onda: original × reconstruída do binário TAF2">
+
+<h2>Como reproduzir</h2>
+<pre>python3 voz.py analisar fala.wav fala.taf2.json
+python3 voz.py empacotar fala.taf2.json fala.taf2
+python3 voz.py desempacotar fala.taf2 fala-restaurada.json
+python3 voz.py sintetizar fala-restaurada.json saida.wav
+python3 voz.py info fala.taf2</pre>
+<p>Detalhes, especificação do binário e limitações: <a href="PARTE2.md">PARTE2.md</a>.</p>
+
+<footer>
+  <p>Site criado por Julio Cesar Campos Machado ·
+  <a href="https://likelook.wixsite.com/solutions">Like Look Solutions — Soluções e Consultoria de TI, desde 1994</a> ·
+  <a href="mailto:juliocamposmachado@gmail.com">juliocamposmachado@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/juliocamposmachado">LinkedIn</a> ·
+  WhatsApp +55 11 97060-3441</p>
+</footer>
+</body>
+</html>
