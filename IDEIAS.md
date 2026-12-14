@@ -13,7 +13,7 @@ guardar a partitura (nota, momento, duração, volume, timbre) em vez de
 - Proposta dele: nova extensão de áudio com menos binário, superando o
   MIDI (décadas de idade, timbres pobres).
 - v1 criada: `tatuape.py` (tocador/render/info) + `demo.tatuape`
-  (15 notas, 1.552 bytes vs 520.380 em WAV = 335× menor).
+  (15 notas, 5,9 s; 1.552 bytes vs 564.524 em WAV = 364× menor; vs 103.279 em MP3 = 67×; ~2,1 kbps).
 - Síntese aditiva: harmônicos por instrumento + envelope (ataque/decaimento).
 
 ### Próximas ideias (a desenvolver)
@@ -24,6 +24,11 @@ guardar a partitura (nota, momento, duração, volume, timbre) em vez de
 - [ ] Transmissão: stream .tatuape na Rádio Tatuapé FM (kbps mínimos)
 - [ ] Especificação formal do formato (versão 1.0) + registro público
 
+### 2026-12-14 — repositório público
+- Repositório `taf-tatuape-audio-format` criado no GitHub de Julio (público).
+- Arquivos publicados para revisão: README com imagens, tocador, demo e este diário.
+- Lançamento nas redes só depois da revisão do Julio.
+
 ## Backup
-- `backup/` — cópia do tocador e da demo (2026-12-13).
-- Regra: toda evolução gera nova entrada neste registro + cópia no backup.
+- O histórico do git guarda todas as versões; cópias locais ficam fora do repositório.
+- Regra: toda evolução gera nova entrada neste registro.

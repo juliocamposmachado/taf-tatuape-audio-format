@@ -10,9 +10,9 @@ reconstrói a onda por síntese no momento da reprodução.
 
 ## Por que usar o TAF?
 
-- **66× menor que MP3** na demo (1,5 KB vs 103 KB); **335× menor que WAV**
-- Uma música de 3 minutos: **~20–50 KB** (contra ~3 MB em MP3)
-- Streaming de instruções: **1–3 kbps** (contra 64 kbps de áudio comum) —
+- **67× menor que MP3** na demo (1.552 bytes vs 103.279); **364× menor que WAV** (564.524 bytes)
+- Uma música de 3 minutos na densidade da demo: **~47 KB** (contra ~1,4 MB em MP3 64 kbps)
+- Streaming de instruções: **~2,1 kbps** na demo (contra 64 kbps de áudio comum) —
   uma rádio inteira cabe numa conexão discada
 - **Sem perda de compressão**: o som é gerado na reprodução, não
   reconstruído de uma cópia degradada

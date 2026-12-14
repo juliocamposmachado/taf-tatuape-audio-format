@@ -59,7 +59,7 @@ if __name__ == "__main__":
     arq = sys.argv[2]
     doc = json.load(open(arq))
     if cmd == "info":
-        wav_equiv = int(max(n["t"]+n["d"] for n in doc["notas"])*SR*2)
+        wav_equiv = int((max(n["t"]+n["d"] for n in doc["notas"])+0.5)*SR*2)
         print(f"Título: {doc.get('titulo','—')}")
         print(f"Notas: {len(doc['notas'])} | Arquivo .tatuape: {os.path.getsize(arq)} bytes")
         print(f"O mesmo áudio em WAV: ~{wav_equiv:,} bytes "
