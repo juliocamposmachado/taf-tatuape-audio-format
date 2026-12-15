@@ -109,7 +109,7 @@ Campanha em ondas, com regra anti-spam do autor (máx. 3 toques/dia, um destinat
 - GitHub release v1.0 "Registro de autoria (2026-12-14)": publicada — https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/tag/v1.0
 - dev.to: artigo técnico publicado — https://dev.to/juliocamposmachado/taf-instruction-based-audio-at-1-3-kbps-for-robots-iot-and-low-bandwidth-radio-3cc5
 - Zenodo: DOI gratuito da release v1.0 — login via GitHub aguardando confirmação do autor (código de verificação); o DOI será acrescentado ao artigo do dev.to e a este documento.
-- Hackaday.io: conta criada (https://hackaday.io/juliocamposmachado) e solicitação de "creator status" enviada; o projeto público será criado após a aprovação da plataforma.
+- Hackaday.io: conta criada (https://hackaday.io/juliocamposmachado); creator status aprovado em 2026-12-15 14:29 (-03) e **projeto público do TAF criado e publicado em 2026-12-15 ~16:15 (-03): https://hackaday.io/project/207776-taf-tatuape-audio-format** (categoria SOFTWARE, 10 tags, 3 imagens, texto completo na seção DETAILS com as medições da Parte 2 de 15/12/2026, licença MIT).
 - Comunidades de robótica, áudio e embarcados: divulgação em andamento (o TAF é pensado para robôs falantes, IoT, microcontroladores, jogos, rádio de baixa banda e educação musical).
 
 ---
