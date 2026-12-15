@@ -76,6 +76,18 @@ one way) is physics and does not change; transmission time and energy
 per message drop dramatically. See
 [docs/FISICA-E-TRANSMISSAO.md](docs/FISICA-E-TRANSMISSAO.md).
 
+## TAF RF: remote controls and wireless devices
+
+The same arithmetic applies on Earth, in low-rate radio links
+(433/868/915 MHz, LoRa, Zigbee, BLE). A 5-second alert in TAF
+(~1.3 KB) crosses a classic 10 kbps remote-control link in
+**1.05 s**, versus **32 s** as MP3 64 kbps — perceived as instant,
+with ~30× less transmit energy and ~34 alerts/hour within a 1%
+duty-cycle limit (versus ~1 as MP3). Honest limit: TAF does not
+improve the radio link itself; it lightens the payload, and the
+receiver must synthesize the sound. Full analysis (Portuguese):
+[docs/TAF-RF.md](docs/TAF-RF.md).
+
 ## Prior-art research
 
 Before claiming any novelty, we surveyed the state of the art up to

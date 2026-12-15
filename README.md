@@ -245,6 +245,13 @@ não afirma isso:
   (3–22 min só de ida) não muda — é física —, mas o tempo de
   transmissão e a energia por mensagem caem drasticamente. Detalhes em
   [docs/FISICA-E-TRANSMISSAO.md](docs/FISICA-E-TRANSMISSAO.md).
+- **TAF RF — controles remotos e dispositivos sem fio**: em enlaces
+  de baixa taxa (433/868/915 MHz, LoRa, Zigbee, BLE), um alerta de
+  5 s em TAF (~1,3 KB) atravessa um enlace de 10 kbps em **1,05 s**,
+  contra **32 s** em MP3 64 kbps — disparo percebido como
+  instantâneo, ~30× menos energia de transmissão e ~34 alertas/hora
+  dentro do limite regulatório de 1% de tempo de ar (contra ~1 em
+  MP3). Análise completa em [docs/TAF-RF.md](docs/TAF-RF.md).
 
 ## Como usar
 
@@ -312,6 +319,7 @@ Crítica técnica bem-vinda.
 | [docs/ESPECIFICACAO.md](docs/ESPECIFICACAO.md) | Especificação do formato Parte 1 (`tatuape/1`) e do binário `TAF2` |
 | [docs/PARTE2-VOZ.md](docs/PARTE2-VOZ.md) | Parte 2: método v1, desenho v2 (fonética + entonação + picos) e estado honesto |
 | [docs/FISICA-E-TRANSMISSAO.md](docs/FISICA-E-TRANSMISSAO.md) | Física do som, eletricidade, amostragem e transmissão (incl. espaço profundo) |
+| [docs/TAF-RF.md](docs/TAF-RF.md) | TAF RF: tempo de disparo, bateria e robustez em enlaces de rádio de baixa taxa (controle remoto, LoRa, Zigbee, BLE) |
 | [docs/RESULTADOS.md](docs/RESULTADOS.md) | Todas as medições, com metodologia e tabelas |
 | [docs/FAQ.md](docs/FAQ.md) | Perguntas de músicos e engenheiros, com respostas honestas |
 | [HISTORIA.md](HISTORIA.md) | O roadmap da criação do TAF, passo a passo |

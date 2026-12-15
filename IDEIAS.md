@@ -54,6 +54,28 @@ guardar a partitura (nota, momento, duração, volume, timbre) em vez de
 - Próximos passos: zeros nasais, excitação glotal mais natural (jitter/
   shimmer), F0 início/fim por segmento, contêiner único notas+voz.
 
+### 2026-12-15 — TAF RF: áudio por instruções em enlaces de rádio
+- Pergunta do Julio: com a melhoria de comunicação do TAF, a
+  comunicação de todos os aparelhos que usam RF melhora, porque o
+  tempo de disparo diminui? Resposta honesta: o disparo diminui
+  mesmo (menos tempo de ar), mas o enlace RF em si (alcance,
+  modulação, interferência) não muda — o que muda é o peso da
+  carga. Julio pediu a seção "TAF RF" com análise séria e vídeo.
+- Análise em `docs/TAF-RF.md`: alerta de 5 s a 10 kbps leva 32,0 s
+  em MP3 64, 8,0 s em Opus 16 e 1,05 s em TAF (~1.315 B); primeiro
+  som do TAF em < 0,5 s (instruções tocam conforme chegam); energia
+  de TX 0,105 J × 3,20 J do MP3 (~30× mais disparos por bateria);
+  duty cycle de 1%: ~34 alertas/hora em TAF × ~1 em MP3; pacote
+  menor = menos erro/colisão e retransmissão barata.
+- Casos de uso: campainha com melodias, alarme com padrões,
+  fechaduras, brinquedos, alertas médicos, rádios IoT/LoRa.
+  Limites honestos registrados: receptor precisa sintetizar; voz
+  gravada complexa não vira instrução fiel (caminho híbrido);
+  em enlaces ≥ 250 kbps a vantagem vira energia/simplicidade.
+- Seção "TAF RF" adicionada ao site (`docs/index.html#taf-rf`) e
+  menções nos READMEs (pt e en). Vídeo sério sobre TAF e RF em
+  preparação a pedido do Julio.
+
 ## Backup
 - O histórico do git guarda todas as versões; cópias locais ficam fora do repositório.
 - Regra: toda evolução gera nova entrada neste registro.
