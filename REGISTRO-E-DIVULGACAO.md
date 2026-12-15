@@ -121,6 +121,7 @@ Campanha em ondas, com regra anti-spam do autor (máx. 3 toques/dia, um destinat
 ### Indústria (pergunta pública do autor)
 
 - 2026-12-15: pergunta pública à **WEG** (Jaraguá do Sul/SC — motores, automação e digitalização) na Página do autor no Facebook, marcando @WEG e @Muse Lab: "o TAF serve pra alguma coisa no que vocês estão fazendo?", com os ângulos industriais (motor inteligente que fala o próprio diagnóstico por voz em banda estreita, alertas sonoros em IoT sem gastar bateria, telemetria com voz) — https://facebook.com/100068505156446/posts/pfbid02gcgfSngBBwV6S9zPZGnw4k3BXF97EyqE6tnB83RkHkZEpEexmUWGCtj6e6gbZpBdl/
+- 2026-12-15: mesma pergunta no perfil do autor no LinkedIn, com a página oficial da WEG marcada (link azul confirmado) e a arte do TAF — https://www.linkedin.com/feed/update/urn:li:activity:7538452450903711744/
 
 ## 3. Como citar
 
