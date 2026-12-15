@@ -116,7 +116,7 @@ Campanha em ondas, com regra anti-spam do autor (máx. 3 toques/dia, um destinat
 
 ### Rede pessoal do autor (músicos e profissionais de som)
 - 2026-12-14: apresentação do TAF a Tobé Lombello (engenheiro de som — Banda Kiss, Rock in Rio): mensagem direta e post público na linha do tempo dele (https://www.facebook.com/tobe.lombello/posts/10241757472246495).
-- 2026-12-14: músicos amigos do autor (Marcio Mello, Momó Solto, banda Catapulta, Anjo Caldas, Gil — filho de Paulinho Boca de Cantor) contatados para opinião sobre o TAF.
+- 2026-12-14: músicos amigos do autor contatados para opinião sobre o TAF (comentário público + mensagem direta com o vídeo de demonstração): Marcio Mello, Momó Souto (vocal da Catapulta), Anjo Caldas (percussão da Catapulta), Ari Bidal (bateria da Catapulta) e Gil Oliveira (filho de Paulinho Boca de Cantor, Novos Baianos).
 
 ## 3. Como citar
 
