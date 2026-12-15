@@ -28,6 +28,7 @@ conexão discada.
 - [O que é o TAF](#o-que-é-o-taf)
 - [A física e a eletrônica por trás](#a-física-e-a-eletrônica-por-trás)
 - [A inspiração: o MIDI de 1983](#a-inspiração-o-midi-de-1983)
+- [Pesquisa de anterioridade](#pesquisa-de-anterioridade)
 - [Arquitetura — Parte 1: música por instruções](#arquitetura--parte-1-música-por-instruções)
 - [Parte 2: voz falada por instruções](#parte-2-voz-falada-por-instruções)
 - [Resultados medidos](#resultados-medidos)
@@ -108,6 +109,22 @@ retoma a ideia com síntese moderna: instrumentos descritos por
 harmônicos e envelopes dentro do próprio arquivo, um formato legível
 (JSON na parte 1), e um caminho híbrido em desenvolvimento — partitura
 + resíduo de áudio real onde a partitura não alcança (voz, texturas).
+
+## Pesquisa de anterioridade
+
+Antes de afirmar qualquer novidade, pesquisamos o estado da arte até
+14/12/2026. Os ingredientes do TAF têm precedentes claros — MIDI
+(1983) e trackers guardam música como instruções; vocoders e o
+Codec2 guardam voz como parâmetros —, mas nenhum formato aberto
+único reunia música com timbre dentro do arquivo **e** voz por
+instruções fonéticas, com especificação simples, demo pública e
+medições publicadas, mirando 1–3 kbps. O relatório completo, com
+metodologia, tabela comparativa e fontes, está em
+[docs/PESQUISA-ANTERIORIDADE.md](docs/PESQUISA-ANTERIORIDADE.md)
+(resumo em inglês:
+[docs/PRIOR-ART-RESEARCH.md](docs/PRIOR-ART-RESEARCH.md)). Se você
+encontrar um precedente equivalente anterior, abra uma issue: o
+relatório será corrigido e o precedente, creditado.
 
 ## Arquitetura — Parte 1: música por instruções
 

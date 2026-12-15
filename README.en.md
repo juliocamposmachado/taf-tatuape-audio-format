@@ -76,6 +76,21 @@ one way) is physics and does not change; transmission time and energy
 per message drop dramatically. See
 [docs/FISICA-E-TRANSMISSAO.md](docs/FISICA-E-TRANSMISSAO.md).
 
+## Prior-art research
+
+Before claiming any novelty, we surveyed the state of the art up to
+December 14, 2026. TAF's ingredients have clear precedents — MIDI
+(1983) and trackers store music as instructions; vocoders and
+Codec2 store speech as parameters — but no single open format
+combined music with in-file parametric timbre **and** speech as
+editable phonetic instructions, with a simple spec, a public demo
+and published measurements, targeting 1–3 kbps. Summary:
+[docs/PRIOR-ART-RESEARCH.md](docs/PRIOR-ART-RESEARCH.md) (full
+report in Portuguese:
+[docs/PESQUISA-ANTERIORIDADE.md](docs/PESQUISA-ANTERIORIDADE.md)).
+If you find an equivalent earlier precedent, please open an issue:
+the report will be corrected and the precedent credited.
+
 ## Authors and license
 
 Created by **Julio Cesar Campos Machado** (Rádio Tatuapé FM, Like Look
