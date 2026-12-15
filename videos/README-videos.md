@@ -36,3 +36,24 @@ ganho do TAF é no áudio que nasce de instruções).
 
 Projeto de Julio Cesar Campos Machado, em colaboração com o Muse
 (Meta AI). Código aberto (MIT) — crítica técnica bem-vinda.
+
+## 3 · TAF RF: áudio por instruções no controle remoto
+
+Em RF, peso é tempo: um alerta de 5 s em TAF (~1,3 KB) dispara em
+~1 s num enlace de 10 kbps, contra 32 s em MP3 64 kbps — ~30× menos
+energia de transmissão. Com os limites honestos: o TAF não melhora o
+enlace, alivia a carga; o receptor precisa sintetizar.
+
+- Vídeo: [taf-rf-explicativo.mp4](taf-rf-explicativo.mp4)
+- Docs relacionados: [TAF RF](../docs/TAF-RF.md)
+
+## 4 · TAF para celulares: bateria e dados nas redes móveis
+
+Do 2G ao 5G, com o modelo de energia acordar + transmitir + cauda:
+no NB-IoT, −78% de energia por alerta contra o MP3 e 408 dias de
+autonomia (5 Wh, 20 alertas/dia) contra 91; no LTE/5G, o ganho de
+bateria é pequeno (~2% ou menos) e o de dados é grande (~760
+alertas/MB contra 25).
+
+- Vídeo: [taf-celulares-explicativo.mp4](taf-celulares-explicativo.mp4)
+- Docs relacionados: [TAF para celulares](../docs/TAF-CELULARES.md)

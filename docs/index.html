@@ -445,6 +445,37 @@
       </div>
     </section>
 
+    <!-- ================= TAF CELULARES ================= -->
+    <section class="tests" id="taf-celulares">
+      <div class="wrap">
+        <h2>TAF para celulares: bateria e dados nas redes móveis</h2>
+        <p class="lede">Na rede celular, acordar o rádio custa — e ficar acordado custa mais. Um alerta de 5 segundos em TAF pesa ~1,3 KB: no NB-IoT (a rede celular dos dispositivos), ele atravessa em 0,35 s e gasta 78% menos bateria que o mesmo alerta em MP3.</p>
+
+        <div class="table-scroll">
+          <table class="data">
+            <thead><tr><th>Alerta de 5 s</th><th class="num">Tempo de ar no NB-IoT</th><th class="num">Energia no NB-IoT</th><th class="num">Energia no GPRS</th><th class="num">Alertas por MB</th></tr></thead>
+            <tbody>
+              <tr><td>MP3 64 kbps</td><td class="num">10,7 s</td><td class="num">9,90 J</td><td class="num">7,70 J</td><td class="num">25</td></tr>
+              <tr><td>Opus 16 kbps</td><td class="num">2,7 s</td><td class="num">3,90 J</td><td class="num">2,90 J</td><td class="num">100</td></tr>
+              <tr><td><b>TAF (~2,1 kbps)</b></td><td class="num"><b>0,35 s</b></td><td class="num"><b>2,16 J (−78%)</b></td><td class="num"><b>1,51 J (−80%)</b></td><td class="num"><b>~760</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="color:var(--muted);margin-top:14px;font-size:.95rem">Um dispositivo NB-IoT com bateria de 5 Wh enviando 20 alertas por dia dura 91 dias em MP3, 228 em Opus — e <b>408 dias em TAF</b>. Em cobertura difícil, onde a rede repete cada transmissão, a vantagem absoluta cresce ainda mais. Relatório completo, rede por rede (2G, NB-IoT, LTE-M, LTE, 5G), com fórmulas e limites: <a href="TAF-CELULARES.md">docs/TAF-CELULARES.md</a>.</p>
+
+        <div class="use-grid" style="margin-top:24px">
+          <article class="use-card">
+            <h3>Onde o TAF celular ganha</h3>
+            <p>Alarmes e rastreadores com padrões sonoros · medidores inteligentes com aviso sonoro · fechaduras celulares · lembretes médicos com melodia identificável · brinquedos conectados · acessibilidade sonora · toques e previews que baixam instantaneamente mesmo em sinal fraco, com 30× menos franquia.</p>
+          </article>
+          <article class="use-card">
+            <h3>Limites honestos</h3>
+            <p>Chamada de voz usa codecs próprios (AMR/EVS) e não é substituível por TAF — fala gravada não vira partitura fiel. No LTE/5G do celular de bolso, a economia de bateria do rádio é pequena (~2% ou menos: quem manda é o custo fixo de acordar o modem); o ganho lá é de dados e confiabilidade. A economia de bateria de verdade mora no NB-IoT, no LTE-M e nos legados 2G.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= USE ================= -->
     <section id="usar">
       <div class="wrap">
@@ -504,6 +535,22 @@ python3 tatuape.py info demo.tatuape</pre>
               <iframe src="https://www.youtube-nocookie.com/embed/QZ9tI47XVug" title="TAF no Espaço — A física das transmissões Terra–Marte: por que áudio por instruções muda a conta" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
             </div>
             <p style="margin-top:10px"><a href="https://youtu.be/QZ9tI47XVug">Assistir no YouTube</a> · <a href="https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/download/v1.1-videos/taf-video2-terra-marte.mp4">Baixar o vídeo (MP4, 2min44s)</a> · <a href="https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/tag/v1.1-videos">Release v1.1-videos</a></p>
+          </article>
+          <article>
+            <h3>3 · TAF RF: áudio por instruções no controle remoto</h3>
+            <p>Em radiofrequência, peso é tempo: um alerta de 5 segundos em TAF (~1,3 KB) dispara em ~1 segundo num enlace clássico de controle remoto, onde o MP3 levaria 32 segundos — com ~30× menos energia de transmissão. A análise completa, com os limites honestos, está na <a href="#taf-rf">seção TAF RF</a>.</p>
+            <div style="position:relative;width:100%;max-width:880px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000">
+              <video controls preload="metadata" src="https://raw.githubusercontent.com/juliocamposmachado/taf-tatuape-audio-format/main/videos/taf-rf-explicativo.mp4" style="position:absolute;inset:0;width:100%;height:100%"></video>
+            </div>
+            <p style="margin-top:10px"><a href="https://github.com/juliocamposmachado/taf-tatuape-audio-format/blob/main/videos/taf-rf-explicativo.mp4">Vídeo no GitHub (MP4)</a> · <a href="TAF-RF.md">Análise completa: docs/TAF-RF.md</a></p>
+          </article>
+          <article>
+            <h3>4 · TAF para celulares: bateria e dados nas redes móveis</h3>
+            <p>Do 2G ao 5G: no NB-IoT, o alerta TAF gasta 78% menos bateria que o MP3 e um dispositivo com 5 Wh dura 408 dias em vez de 91; no LTE/5G, o ganho é de dados, não de bateria — os números, com honestidade, na <a href="#taf-celulares">seção TAF para celulares</a>.</p>
+            <div style="position:relative;width:100%;max-width:880px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000">
+              <video controls preload="metadata" src="https://raw.githubusercontent.com/juliocamposmachado/taf-tatuape-audio-format/main/videos/taf-celulares-explicativo.mp4" style="position:absolute;inset:0;width:100%;height:100%"></video>
+            </div>
+            <p style="margin-top:10px"><a href="https://github.com/juliocamposmachado/taf-tatuape-audio-format/blob/main/videos/taf-celulares-explicativo.mp4">Vídeo no GitHub (MP4)</a> · <a href="TAF-CELULARES.md">Relatório completo: docs/TAF-CELULARES.md</a></p>
           </article>
         </div>
         <p style="margin-top:18px">Projeto de Julio Cesar Campos Machado, em colaboração com o Muse (Meta AI). Código aberto — crítica técnica bem-vinda.</p>

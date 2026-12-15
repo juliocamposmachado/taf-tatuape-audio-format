@@ -88,6 +88,30 @@ improve the radio link itself; it lightens the payload, and the
 receiver must synthesize the sound. Full analysis (Portuguese):
 [docs/TAF-RF.md](docs/TAF-RF.md).
 
+## TAF for mobile networks
+
+On cellular IoT networks (NB-IoT, LTE-M, GPRS/EDGE), a 5-second
+TAF alert crosses NB-IoT in **0.35 s** (MP3: 10.7 s) using **78%
+less energy** per alert (2.16 J vs 9.90 J); an NB-IoT device with
+a 5 Wh battery sending 20 alerts/day lasts **408 days** with TAF
+versus 91 with MP3, and **~760 alerts fit in 1 MB** (MP3: 25). On
+LTE/5G the battery gain is small (~2% or less — modem wake-up
+cost dominates) and the data gain is large. Full report
+(Portuguese): [docs/TAF-CELULARES.md](docs/TAF-CELULARES.md).
+
+## Explainer videos
+
+Two serious explainer videos (Portuguese), credited to Julio Cesar
+Campos Machado (Like Look Solutions) with Muse (Meta AI), also
+embedded on the [project site](https://juliocamposmachado.github.io/taf-tatuape-audio-format/#videos):
+
+- **TAF RF — instruction audio for remote controls**: a 5-second
+  TAF alert fires in ~1 s where MP3 would take 32 s.
+  [Video](videos/taf-rf-explicativo.mp4) · [Analysis](docs/TAF-RF.md)
+- **TAF for mobile networks — battery and data**: −78% energy per
+  alert on NB-IoT; 408 days of battery life vs 91 with MP3.
+  [Video](videos/taf-celulares-explicativo.mp4) · [Report](docs/TAF-CELULARES.md)
+
 ## Prior-art research
 
 Before claiming any novelty, we surveyed the state of the art up to

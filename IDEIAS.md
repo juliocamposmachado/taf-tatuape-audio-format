@@ -76,6 +76,33 @@ guardar a partitura (nota, momento, duração, volume, timbre) em vez de
   menções nos READMEs (pt e en). Vídeo sério sobre TAF e RF em
   preparação a pedido do Julio.
 
+### 2026-12-15 — TAF para celulares e redes móveis
+- Pergunta do Julio: o TAF é aplicável à rede de celular? Quanto
+  diminui o uso de bateria? Pediu relatório completo (todas as
+  redes: LTE e demais), seção no site/repo e um vídeo sério.
+- Relatório em `docs/TAF-CELULARES.md`: modelo de energia
+  E = acordar + P_tx × tempo de ar + cauda (tail energy/RRC).
+  Alerta de 5 s: no NB-IoT, TAF 0,35 s de ar e 2,16 J × MP3
+  10,7 s e 9,90 J (−78%); GPRS −80%; EDGE −53%; LTE-M −34%;
+  LTE/5G só −2% a −0,4% (custo fixo de acordar domina — limite
+  honesto registrado). Dispositivo NB-IoT, bateria 5 Wh,
+  20 alertas/dia: TAF 408 dias × MP3 91 dias × Opus 228 dias.
+  Dados: ~760 alertas/MB em TAF × 25 em MP3. Repetições de
+  cobertura do NB-IoT ampliam a vantagem absoluta do pacote
+  pequeno; TAF cabe nas otimizações de dados pequenos (1–2
+  pacotes) e toca conforme as instruções chegam (MP3 64 num
+  enlace de 30 kbps precisa baixar tudo antes de tocar).
+- Limites honestos: chamada de voz usa AMR/EVS e não é
+  substituível (fala gravada não é sintetizável fielmente);
+  streaming comercial idem; latência de rede não muda; receptor
+  precisa sintetizar. Casos de uso: alarmes/rastreadores com
+  som, medidores com aviso sonoro, fechaduras, lembretes
+  médicos, brinquedos conectados, acessibilidade sonora,
+  toques/previews com 30× menos franquia.
+- Seção "TAF para celulares" no site (`#taf-celulares`, após a
+  TAF RF) e menções nos READMEs. Vídeo sério TAF + celulares
+  pedido pelo Julio (produção fora desta entrada).
+
 ## Backup
 - O histórico do git guarda todas as versões; cópias locais ficam fora do repositório.
 - Regra: toda evolução gera nova entrada neste registro.

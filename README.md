@@ -252,6 +252,15 @@ não afirma isso:
   instantâneo, ~30× menos energia de transmissão e ~34 alertas/hora
   dentro do limite regulatório de 1% de tempo de ar (contra ~1 em
   MP3). Análise completa em [docs/TAF-RF.md](docs/TAF-RF.md).
+- **TAF para celulares e redes móveis**: nas redes celulares de
+  dispositivos (NB-IoT, LTE-M, GPRS/EDGE), um alerta de 5 s em TAF
+  atravessa o NB-IoT em **0,35 s** (MP3: 10,7 s) gastando **78%
+  menos energia** por alerta (2,16 J × 9,90 J); um dispositivo
+  NB-IoT com bateria de 5 Wh e 20 alertas/dia dura **408 dias** em
+  TAF contra 91 em MP3, e cabem **~760 alertas por MB** (MP3: 25).
+  No LTE/5G, o ganho de bateria é pequeno (~2% ou menos) e o de
+  dados é grande — limites honestos no relatório completo em
+  [docs/TAF-CELULARES.md](docs/TAF-CELULARES.md).
 
 ## Como usar
 
@@ -312,6 +321,20 @@ Limites honestos, como sempre: o TAF não substitui MP3/WAV para qualquer
 gravação; ele é forte onde o som nasce de instruções e é sintetizado.
 Crítica técnica bem-vinda.
 
+### Vídeos explicativos (RF e celulares)
+
+Dois vídeos explicativos sérios, com os créditos de Julio Cesar Campos
+Machado (Like Look Solutions) e Muse (Meta AI), também incorporados na
+[seção de vídeos do site](https://juliocamposmachado.github.io/taf-tatuape-audio-format/#videos):
+
+3. **TAF RF — áudio por instruções no controle remoto** — em RF, peso é
+   tempo: o alerta de 5 s em TAF dispara em ~1 s onde o MP3 levaria 32 s.
+   [▶ Vídeo](videos/taf-rf-explicativo.mp4) · [Análise](docs/TAF-RF.md)
+4. **TAF para celulares — bateria e dados nas redes móveis** — do 2G ao
+   5G: −78% de energia por alerta no NB-IoT e 408 dias de autonomia
+   contra 91 do MP3.
+   [▶ Vídeo](videos/taf-celulares-explicativo.mp4) · [Relatório](docs/TAF-CELULARES.md)
+
 ## Documentação
 
 | Documento | Conteúdo |
@@ -320,6 +343,7 @@ Crítica técnica bem-vinda.
 | [docs/PARTE2-VOZ.md](docs/PARTE2-VOZ.md) | Parte 2: método v1, desenho v2 (fonética + entonação + picos) e estado honesto |
 | [docs/FISICA-E-TRANSMISSAO.md](docs/FISICA-E-TRANSMISSAO.md) | Física do som, eletricidade, amostragem e transmissão (incl. espaço profundo) |
 | [docs/TAF-RF.md](docs/TAF-RF.md) | TAF RF: tempo de disparo, bateria e robustez em enlaces de rádio de baixa taxa (controle remoto, LoRa, Zigbee, BLE) |
+| [docs/TAF-CELULARES.md](docs/TAF-CELULARES.md) | TAF para celulares: bateria, dados e disparo nas redes móveis (2G, NB-IoT, LTE-M, LTE, 5G), com modelo de energia acordar + transmitir + cauda |
 | [docs/RESULTADOS.md](docs/RESULTADOS.md) | Todas as medições, com metodologia e tabelas |
 | [docs/FAQ.md](docs/FAQ.md) | Perguntas de músicos e engenheiros, com respostas honestas |
 | [HISTORIA.md](HISTORIA.md) | O roadmap da criação do TAF, passo a passo |
