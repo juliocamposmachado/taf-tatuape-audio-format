@@ -261,23 +261,27 @@ Demo ouvível no navegador (WAV × MP3 × TAF lado a lado):
 
 ## Vídeos
 
-Dois vídeos sérios e didáticos (pt-BR, 1080p, legendas queimadas), também
-disponíveis para download na
-[Release v1.1-videos](https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/tag/v1.1-videos)
-e incorporados no [site do projeto](https://juliocamposmachado.github.io/taf-tatuape-audio-format/#videos):
+Dois vídeos sérios e didáticos (pt-BR, 1080p, legendas queimadas), publicados
+no YouTube (canal
+[@JulioCamposMachado](https://www.youtube.com/@JulioCamposMachado)),
+incorporados no [site do projeto](https://juliocamposmachado.github.io/taf-tatuape-audio-format/#videos)
+e também disponíveis para download na
+[Release v1.1-videos](https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/tag/v1.1-videos):
 
 1. **Áudio por instruções: a partitura em vez da onda** (4min28s) — a
    física e a eletricidade do som, o MIDI de 1983, o TAF parte 1 (67×
    menor que o MP3 na demo), a parte 2 de voz por fonética + entonação +
    picos de frequência, os números medidos com honestidade e a correção
    em andamento.
-   [MP4](https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/download/v1.1-videos/taf-video1-audio-por-instrucoes.mp4)
+   [▶ YouTube](https://youtu.be/3OKI_jASGZ4)
+   · [MP4](https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/download/v1.1-videos/taf-video1-audio-por-instrucoes.mp4)
    · [Roteiro](video-explicativo/roteiro.md)
 2. **TAF no Espaço: a física das transmissões Terra–Marte** (2min44s) —
    distância e tempo da luz, enlaces de poucos kbps, o peso de 1 minuto
    de áudio (MP3 480 KB × TAF 15 KB) e a conta da transmissão (32 min ×
    1 min num enlace de 2 kbps).
-   [MP4](https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/download/v1.1-videos/taf-video2-terra-marte.mp4)
+   [▶ YouTube](https://youtu.be/QZ9tI47XVug)
+   · [MP4](https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/download/v1.1-videos/taf-video2-terra-marte.mp4)
    · [Roteiro](video-marte/roteiro.md)
 
 Limites honestos, como sempre: o TAF não substitui MP3/WAV para qualquer
