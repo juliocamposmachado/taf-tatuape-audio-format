@@ -100,7 +100,7 @@ Campanha em ondas, com regra anti-spam do autor (máx. 3 toques/dia, um destinat
 | Tratore | contato@tratore.com.br | 2026-12-14 | enviado |
 | ONErpm | info@onerpm.com | 2026-12-14 | enviado |
 | Biscoito Fino | faleconosco@biscoitofino.com.br | 2026-12-14 | enviado |
-| ONErpm — Paulo Felix (analista de negócios; contato pessoal do autor) | Messenger + comentários/DM nas redes da ONErpm | 2026-12-14 | em execução |
+| ONErpm — Paulo Felix (analista de negócios; amigo do autor há ~20 anos) | Messenger direto + comentário na página FB da ONErpm Brasil + comentário e DM no Instagram @onerpm | 2026-12-14 | enviados (FB: https://www.facebook.com/reel/4640112802886396/?comment_id=1039648585859650 · IG: https://www.instagram.com/p/Dg0BQgqFM_d/c/18224647858348565/) |
 | ADA Brasil, Sony Music Brasil, Altafonte (imprensa) | e-mail | 2026-12-15 | agendado |
 | Deck, The Orchard, TuneCore, CD Baby, DistroKid, Believe, Universal, Vevo | e-mail/formulário | ondas seguintes | planejado |
 
