@@ -106,9 +106,10 @@ Campanha em ondas, com regra anti-spam do autor (máx. 3 toques/dia, um destinat
 
 ### 2.6 Registros técnicos e fóruns (em execução)
 
-- Zenodo: DOI gratuito da release v1.0 (registro científico internacional) — em execução.
-- dev.to: artigo técnico "TAF: instruction-based audio at 1-3 kbps for robots, IoT and low-bandwidth radio" — em execução.
-- Hackaday.io: projeto público voltado a makers, robótica e embarcados — em execução.
+- GitHub release v1.0 "Registro de autoria (2026-12-14)": publicada — https://github.com/juliocamposmachado/taf-tatuape-audio-format/releases/tag/v1.0
+- dev.to: artigo técnico publicado — https://dev.to/juliocamposmachado/taf-instruction-based-audio-at-1-3-kbps-for-robots-iot-and-low-bandwidth-radio-3cc5
+- Zenodo: DOI gratuito da release v1.0 — login via GitHub aguardando confirmação do autor (código de verificação); o DOI será acrescentado ao artigo do dev.to e a este documento.
+- Hackaday.io: conta criada (https://hackaday.io/juliocamposmachado) e solicitação de "creator status" enviada; o projeto público será criado após a aprovação da plataforma.
 - Comunidades de robótica, áudio e embarcados: divulgação em andamento (o TAF é pensado para robôs falantes, IoT, microcontroladores, jogos, rádio de baixa banda e educação musical).
 
 ---
