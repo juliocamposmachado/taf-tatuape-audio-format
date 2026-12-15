@@ -118,6 +118,10 @@ Campanha em ondas, com regra anti-spam do autor (máx. 3 toques/dia, um destinat
 - 2026-12-14: apresentação do TAF a Tobé Lombello (engenheiro de som — Banda Kiss, Rock in Rio): mensagem direta e post público na linha do tempo dele (https://www.facebook.com/tobe.lombello/posts/10241757472246495).
 - 2026-12-14: músicos amigos do autor contatados para opinião sobre o TAF (comentário público + mensagem direta com o vídeo de demonstração): Marcio Mello, Momó Souto (vocal da Catapulta), Anjo Caldas (percussão da Catapulta), Ari Bidal (bateria da Catapulta) e Gil Oliveira (filho de Paulinho Boca de Cantor, Novos Baianos).
 
+### Indústria (pergunta pública do autor)
+
+- 2026-12-15: pergunta pública à **WEG** (Jaraguá do Sul/SC — motores, automação e digitalização) na Página do autor no Facebook, marcando @WEG e @Muse Lab: "o TAF serve pra alguma coisa no que vocês estão fazendo?", com os ângulos industriais (motor inteligente que fala o próprio diagnóstico por voz em banda estreita, alertas sonoros em IoT sem gastar bateria, telemetria com voz) — https://facebook.com/100068505156446/posts/pfbid02gcgfSngBBwV6S9zPZGnw4k3BXF97EyqE6tnB83RkHkZEpEexmUWGCtj6e6gbZpBdl/
+
 ## 3. Como citar
 
 Julio Cesar Campos Machado (com Muse, Meta AI). *TAF — Tatuape Audio Format: áudio por instruções*. 2026. https://github.com/juliocamposmachado/taf-tatuape-audio-format
