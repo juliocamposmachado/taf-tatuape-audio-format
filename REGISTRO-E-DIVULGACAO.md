@@ -114,6 +114,10 @@ Campanha em ondas, com regra anti-spam do autor (máx. 3 toques/dia, um destinat
 
 ---
 
+### Rede pessoal do autor (músicos e profissionais de som)
+- 2026-12-14: apresentação do TAF a Tobé Lombello (engenheiro de som — Banda Kiss, Rock in Rio): mensagem direta e post público na linha do tempo dele (https://www.facebook.com/tobe.lombello/posts/10241757472246495).
+- 2026-12-14: músicos amigos do autor (Marcio Mello, Momó Solto, banda Catapulta, Anjo Caldas, Gil — filho de Paulinho Boca de Cantor) contatados para opinião sobre o TAF.
+
 ## 3. Como citar
 
 Julio Cesar Campos Machado (com Muse, Meta AI). *TAF — Tatuape Audio Format: áudio por instruções*. 2026. https://github.com/juliocamposmachado/taf-tatuape-audio-format
