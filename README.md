@@ -351,6 +351,7 @@ comunidade é convidada a continuar.
 - Site: https://juliocamposmachado.github.io/taf-tatuape-audio-format/
 - Livro: https://juliocamposmachado.github.io/livro-composicao-do-som/
 - Rádio Tatuapé FM: a rádio que toca sozinha
+- Registro de autoria e divulgação: [REGISTRO-E-DIVULGACAO.md](REGISTRO-E-DIVULGACAO.md) — provas gratuitas de autoria (OpenTimestamps, Software Heritage, Wayback) e a lista de todos os órgãos, redações, empresas e comunidades a quem o TAF foi comunicado.
 
 Licença: **MIT** — use, evolua e compartilhe com a comunidade. Ver
 [LICENSE](LICENSE).
