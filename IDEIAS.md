@@ -242,7 +242,11 @@ guardar a partitura (nota, momento, duração, volume, timbre) em vez de
   × A × B a 60 ms, escuta cega com repetido escondido, notas
   antes da chave, números depois. Crédito das sugestões do
   desenho do teste: Assistente para empresas da Meta AI, em
-  conversa com Julio; decisão e ouvido final de Julio. Primeiro
+  conversa com Julio; decisão e ouvido final de Julio.
+  Correção de data (Julio, 23/12 04:29): o "amanhã" do plano
+  é hoje, 23/12, antivéspera de Natal, depois de dormir —
+  não 24/12. Lembrete ajustado para hoje por volta do
+  meio-dia. Primeiro
   relato a ela depois da escuta: se o repetido escondido
   recebeu a mesma nota, para saber se o juiz estava firme.
 
