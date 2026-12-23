@@ -54,6 +54,7 @@ DEENFASE = 0.80
 PASSA_ALTA_HZ = 90.0
 SHELF_4K_DB = -3.0
 SHELF_6K_DB = -9.0
+TETO_POLO_HZ = 6800.0       # acima disso o polo vira clique de Nyquist
 
 
 def _shelf(y, fc, gain_db):
@@ -105,7 +106,11 @@ def sintetizar_eq(doc):
     NP = np.zeros(n, int)
     ult = [(500, 150), (1500, 180), (2500, 240), (3400, 300)]
     for i, s in enumerate(segs):
-        polos = [tuple(p) for p in s.get("polos", []) if p[0] > 10]
+        # polos no teto (8 kHz = Nyquist) fora: par complexo ali
+        # oscila alternando o sinal a cada amostra e vira clique/
+        # palma nas trocas de som (medido 2026-12-23 à noite)
+        polos = [tuple(p) for p in s.get("polos", [])
+                 if 10 < p[0] < TETO_POLO_HZ]
         if polos:
             ult = polos
         NP[i] = len(ult)
