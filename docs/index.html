@@ -135,6 +135,25 @@
       .reveal tr:last-child td{border-bottom:none}
       .reveal .your-notes{font-family:"IBM Plex Mono",monospace;color:var(--taf);font-weight:600}
 
+
+      /* ---------- autoeq ---------- */
+      .autoeq-wrap{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:32px;overflow-x:auto}
+      .autoeq-table{width:100%;border-collapse:collapse;min-width:640px}
+      .autoeq-table th,.autoeq-table td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+      .autoeq-table th{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted);background:var(--panel2)}
+      .autoeq-table tr:last-child td{border-bottom:none}
+      .autoeq-table input[type=range]{width:150px}
+      .autoeq-num{font-family:"IBM Plex Mono",monospace;font-weight:600;white-space:nowrap}
+      .autoeq-cut{color:var(--amber)}
+      .autoeq-ok{color:var(--taf)}
+      .autoeq-presets{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+      .autoeq-bytes{margin-top:18px;background:var(--taf-soft);border:1px solid var(--taf);border-radius:14px;padding:16px 18px}
+      .autoeq-bytes b{font-family:"Archivo",sans-serif;font-size:1.3rem}
+      .autoeq-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+      .autoeq-step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+      .autoeq-step h3{margin-bottom:8px}
+      .autoeq-step p{color:var(--muted)}
+
       /* ---------- how ---------- */
       .how{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
       .how-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
@@ -394,6 +413,101 @@
           <p><b>A engenharia por trás:</b> zipar música já comprimida quase não reduz — medimos só 0,8% num MP3 da grade. Sem perda de verdade é o FLAC, o “ZIP especializado em áudio”, mas contra um MP3 ele fica maior, porque o MP3 já descartou informação na origem. Não existe compressor sem perda que deixe uma playlist gravada minúscula. O caminho honesto é compressão inteligente que o ouvido aceita: a música inteira caiu de 8,68 MB para 1,96 MB em Opus 64, e outra faixa da grade, de 9,98 MB para 2,25 MB no protótipo .taf de playlist — núcleo pequeno mais a camada de instruções do TAF.</p>
           <p><b>E a partitura?</b> Essa é a outra engenharia do TAF, e a diferença importa: o MP3 guarda o concerto gravado pelo microfone do estúdio; o TAF puro guarda a partitura — melodia, ritmo, tom, intenção da voz e timbre escritos como instruções — e o aparelho vira o músico que toca na hora. A clareza muda porque é uma nova execução, não a gravação antiga encolhida. Na demo desta página, 5,9 segundos nascidos por instruções couberam em 1.552 bytes.</p>
           <p>Depois de mais de 40 anos do MIDI, chega o TAF. Criado por <b>Julio Cesar Campos Machado</b> com Muse (Meta AI).</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= AUTOEQ ================= -->
+    <section id="autoeq">
+      <div class="wrap">
+        <h2>TAF AutoEQ: a música lê a aparelhagem</h2>
+        <p class="lede">Ideia de Julio Cesar Campos Machado: uma tabela por frequência dentro do arquivo. Nos primeiros segundos, o tocador mede os picos que voltam do ambiente e corta ou sobe cada faixa conforme a leitura — se está sobrecarregado, corta; se está apagado, levanta um pouco. Mexa nas leituras abaixo e veja a tabela decidir.</p>
+        <div class="autoeq-wrap">
+          <table class="autoeq-table">
+            <thead><tr><th>Frequência</th><th>Leitura da aparelhagem</th><th>Leitura</th><th>Corte da tabela</th><th>Resultado</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><b>60 Hz</b><br><span style="color:var(--muted)">subgrave</span></td>
+                <td><input type="range" class="eq-read" data-hz="60" min="-12" max="12" step="1" value="0" aria-label="Leitura em 60 Hz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>120 Hz</b><br><span style="color:var(--muted)">grave</span></td>
+                <td><input type="range" class="eq-read" data-hz="120" min="-12" max="12" step="1" value="0" aria-label="Leitura em 120 Hz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>250 Hz</b><br><span style="color:var(--muted)">grave alto</span></td>
+                <td><input type="range" class="eq-read" data-hz="250" min="-12" max="12" step="1" value="0" aria-label="Leitura em 250 Hz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>500 Hz</b><br><span style="color:var(--muted)">médio grave</span></td>
+                <td><input type="range" class="eq-read" data-hz="500" min="-12" max="12" step="1" value="0" aria-label="Leitura em 500 Hz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>1 kHz</b><br><span style="color:var(--muted)">médio</span></td>
+                <td><input type="range" class="eq-read" data-hz="1000" min="-12" max="12" step="1" value="0" aria-label="Leitura em 1 kHz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>2.5 kHz</b><br><span style="color:var(--muted)">presença</span></td>
+                <td><input type="range" class="eq-read" data-hz="2500" min="-12" max="12" step="1" value="0" aria-label="Leitura em 2.5 kHz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>3.5 kHz</b><br><span style="color:var(--muted)">presença alta</span></td>
+                <td><input type="range" class="eq-read" data-hz="3500" min="-12" max="12" step="1" value="0" aria-label="Leitura em 3.5 kHz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>8 kHz</b><br><span style="color:var(--muted)">brilho</span></td>
+                <td><input type="range" class="eq-read" data-hz="8000" min="-12" max="12" step="1" value="0" aria-label="Leitura em 8 kHz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+              <tr>
+                <td><b>12 kHz</b><br><span style="color:var(--muted)">ar</span></td>
+                <td><input type="range" class="eq-read" data-hz="12000" min="-12" max="12" step="1" value="0" aria-label="Leitura em 12 kHz"></td>
+                <td class="autoeq-num eq-read-val">0 dB</td>
+                <td class="autoeq-num autoeq-cut eq-cut">0 dB</td>
+                <td class="autoeq-num eq-result">0 dB</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="autoeq-presets">
+            <button class="chip-btn eq-preset" type="button" data-preset="caixinha">Caixinha sobrecarregada</button>
+            <button class="chip-btn eq-preset" type="button" data-preset="quarto">Quarto com grave sobrando</button>
+            <button class="chip-btn eq-preset" type="button" data-preset="apagado">Som apagado</button>
+            <button class="chip-btn eq-preset" type="button" data-preset="equilibrado">Equilibrado</button>
+          </div>
+          <div class="autoeq-bytes">
+            <b id="eqBytes">— bytes</b>
+            <p>É o tamanho da tabela de instruções dentro do arquivo. A leitura dos picos acontece na memória do tocador, nos primeiros segundos, e <b>não fica gravada na música</b>. Numa música de 2,25 MB, a tabela é menos de 0,02% do arquivo — não enche nada.</p>
+          </div>
+        </div>
+        <div class="autoeq-steps">
+          <article class="autoeq-step"><h3>1. A música carrega a tabela</h3><p>Frequências, alvo, tolerância e limites de corte escritos como instruções TAF, em poucos bytes.</p></article>
+          <article class="autoeq-step"><h3>2. O tocador lê os picos</h3><p>Nos primeiros segundos, usando a introdução ou um piloto de calibração, o aparelho mede o que volta pelo microfone. O arquivo sozinho não lê voltagem — quem mede é o tocador.</p></article>
+          <article class="autoeq-step"><h3>3. A tabela decide o corte</h3><p>Passou do alvo além da tolerância, corta proporcionalmente, com teto de segurança. Faltou, sobe só metade — levantar demais distorce.</p></article>
+          <article class="autoeq-step"><h3>4. Ajuste devagar</h3><p>A correção entra suave e trava, para a música não ficar “respirando”. Sobrecarga some, identidade da gravação fica.</p></article>
         </div>
       </div>
     </section>
@@ -1022,6 +1136,51 @@ python3 tatuape.py info demo.tatuape</pre>
           status.textContent = "chave revelada";
           box.scrollIntoView({behavior:"smooth", block:"start"});
         });
+      })();
+
+
+      /* ---------- autoeq ---------- */
+      (function(){
+        var sliders = Array.prototype.slice.call(document.querySelectorAll(".eq-read"));
+        if(!sliders.length) return;
+        var presets = {
+          caixinha:[10,9,6,3,0,2,4,7,5],
+          quarto:[8,10,7,4,0,-1,0,1,0],
+          apagado:[-2,-1,0,1,0,-4,-5,-7,-8],
+          equilibrado:[0,1,0,0,0,1,0,0,-1]
+        };
+        function corte(leitura){
+          var tol = 2;
+          if(leitura > tol) return Math.max(-9, -0.75*(leitura-tol));
+          if(leitura < -tol) return Math.min(4, -0.5*(leitura+tol));
+          return 0;
+        }
+        function fmt(v){ return (v>0?"+":"") + (Math.round(v*10)/10).toString().replace(".",",") + " dB"; }
+        function update(){
+          var tabela = {autoeq:{alvo_db:0,tolerancia_db:2,bandas:[]}};
+          sliders.forEach(function(s){
+            var leitura = parseInt(s.value,10);
+            var c = corte(leitura);
+            var row = s.closest("tr");
+            row.querySelector(".eq-read-val").textContent = fmt(leitura);
+            var cutEl = row.querySelector(".eq-cut");
+            cutEl.textContent = fmt(c);
+            cutEl.className = "autoeq-num eq-cut " + (Math.abs(c) < 0.1 ? "autoeq-ok" : "autoeq-cut");
+            row.querySelector(".eq-result").textContent = fmt(leitura + c);
+            tabela.autoeq.bandas.push({hz:parseInt(s.getAttribute("data-hz"),10),corte_max_db:-9,subida_max_db:4});
+          });
+          var bytes = new Blob([JSON.stringify(tabela)]).size;
+          document.getElementById("eqBytes").textContent = bytes + " bytes";
+        }
+        sliders.forEach(function(s){ s.addEventListener("input", update); });
+        document.querySelectorAll(".eq-preset").forEach(function(b){
+          b.addEventListener("click", function(){
+            var vals = presets[b.getAttribute("data-preset")] || [];
+            sliders.forEach(function(s,i){ s.value = vals[i] || 0; });
+            update();
+          });
+        });
+        update();
       })();
 
       /* ---------- copy commands ---------- */
