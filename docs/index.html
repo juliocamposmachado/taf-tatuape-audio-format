@@ -107,6 +107,34 @@
       .fmt .play-taf{width:100%;justify-content:center}
       .compare-foot{color:var(--muted);font-size:.92rem;margin-top:18px;max-width:52rem}
 
+
+      /* ---------- escuta cega ---------- */
+      .blind-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:36px}
+      .blind-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+      .blind-card .letter{font-family:"Archivo",sans-serif;font-weight:900;font-size:2rem;letter-spacing:-.02em}
+      .blind-card audio{width:100%;height:40px}
+      .blind-card .rate-label{color:var(--muted);font-size:.9rem}
+      .rate-row{display:flex;gap:6px}
+      .rate-btn{flex:1;border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:10px;
+        padding:8px 0;font-weight:700;cursor:pointer;font-family:inherit;min-height:42px}
+      .rate-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+      .rate-btn.picked{background:var(--taf);border-color:var(--taf);color:#06130c}
+      @media (prefers-color-scheme:light){.rate-btn.picked{color:#fff}}
+      .blind-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+      .btn-reveal{background:var(--amber);color:#1a1000}
+      .btn-reveal:disabled{opacity:.45;cursor:not-allowed}
+      .blind-status{color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:.92rem}
+      .reveal{display:none;margin-top:28px;background:var(--panel);border:2px solid var(--taf);border-radius:18px;padding:26px}
+      .reveal.open{display:block}
+      .reveal h3{margin-bottom:10px}
+      .reveal p{color:var(--muted);margin-top:12px;max-width:52rem}
+      .reveal p b{color:var(--ink)}
+      .reveal table{width:100%;border-collapse:collapse;margin-top:16px}
+      .reveal th,.reveal td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:.98rem}
+      .reveal th{background:var(--panel2);font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted)}
+      .reveal tr:last-child td{border-bottom:none}
+      .reveal .your-notes{font-family:"IBM Plex Mono",monospace;color:var(--taf);font-weight:600}
+
       /* ---------- how ---------- */
       .how{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
       .how-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
@@ -304,6 +332,69 @@
           </article>
         </div>
         <p class="compare-foot">A barra do TAF tem 0,27% da largura da barra do WAV — é por isso que ela quase some. E o arquivo é legível: <a href="data:application/octet-stream;base64,ewogImZvcm1hdG8iOiAidGF0dWFwZS8xIiwKICJ0aXR1bG8iOiAiRGVtbyBUYXR1YXDDqSDigJQgcHJpbWVpcmEgbcO6c2ljYSBkbyBmb3JtYXRvIiwKICJicG0iOiAxMjAsCiAiaW5zdHJ1bWVudG9zIjogewogICJwaWFubyI6IHsKICAgImhhcm1vbmljb3MiOiBbCiAgICAxLjAsCiAgICAwLjUsCiAgICAwLjI1LAogICAgMC4xMgogICBdLAogICAiYXRhcXVlIjogMC4wMDUsCiAgICJkZWNhaW1lbnRvIjogMS4yCiAgfSwKICAiYmFpeG8iOiB7CiAgICJoYXJtb25pY29zIjogWwogICAgMS4wLAogICAgMC4zLAogICAgMC4xCiAgIF0sCiAgICJhdGFxdWUiOiAwLjAxLAogICAiZGVjYWltZW50byI6IDAuNgogIH0KIH0sCiAibm90YXMiOiBbCiAgewogICAibiI6ICJEbzQiLAogICAidCI6IDAsCiAgICJkIjogMC45LAogICAidiI6IDAuODUsCiAgICJpIjogInBpYW5vIgogIH0sCiAgewogICAibiI6ICJNaTQiLAogICAidCI6IDAuNSwKICAgImQiOiAwLjksCiAgICJ2IjogMC44NSwKICAgImkiOiAicGlhbm8iCiAgfSwKICB7CiAgICJuIjogIlNvbDQiLAogICAidCI6IDEsCiAgICJkIjogMC45LAogICAidiI6IDAuODUsCiAgICJpIjogInBpYW5vIgogIH0sCiAgewogICAibiI6ICJEbzUiLAogICAidCI6IDEuNSwKICAgImQiOiAwLjksCiAgICJ2IjogMC44NSwKICAgImkiOiAicGlhbm8iCiAgfSwKICB7CiAgICJuIjogIlNpNCIsCiAgICJ0IjogMiwKICAgImQiOiAwLjksCiAgICJ2IjogMC44NSwKICAgImkiOiAicGlhbm8iCiAgfSwKICB7CiAgICJuIjogIlNvbDQiLAogICAidCI6IDIuNSwKICAgImQiOiAwLjksCiAgICJ2IjogMC44NSwKICAgImkiOiAicGlhbm8iCiAgfSwKICB7CiAgICJuIjogIkxhNCIsCiAgICJ0IjogMywKICAgImQiOiAwLjksCiAgICJ2IjogMC44NSwKICAgImkiOiAicGlhbm8iCiAgfSwKICB7CiAgICJuIjogIlNvbDQiLAogICAidCI6IDMuNSwKICAgImQiOiAwLjksCiAgICJ2IjogMC44NSwKICAgImkiOiAicGlhbm8iCiAgfSwKICB7CiAgICJuIjogIk1pNCIsCiAgICJ0IjogNCwKICAgImQiOiAwLjksCiAgICJ2IjogMC44NSwKICAgImkiOiAicGlhbm8iCiAgfSwKICB7CiAgICJuIjogIlJlNCIsCiAgICJ0IjogNC41LAogICAiZCI6IDAuOSwKICAgInYiOiAwLjg1LAogICAiaSI6ICJwaWFubyIKICB9LAogIHsKICAgIm4iOiAiRG80IiwKICAgInQiOiA1LAogICAiZCI6IDAuOSwKICAgInYiOiAwLjg1LAogICAiaSI6ICJwaWFubyIKICB9LAogIHsKICAgIm4iOiAiRG8zIiwKICAgInQiOiAwLAogICAiZCI6IDEuNCwKICAgInYiOiAwLjcsCiAgICJpIjogImJhaXhvIgogIH0sCiAgewogICAibiI6ICJTb2wyIiwKICAgInQiOiAxLjUsCiAgICJkIjogMS40LAogICAidiI6IDAuNywKICAgImkiOiAiYmFpeG8iCiAgfSwKICB7CiAgICJuIjogIkxhMiIsCiAgICJ0IjogMywKICAgImQiOiAxLjQsCiAgICJ2IjogMC43LAogICAiaSI6ICJiYWl4byIKICB9LAogIHsKICAgIm4iOiAiU29sMiIsCiAgICJ0IjogNC41LAogICAiZCI6IDEuNCwKICAgInYiOiAwLjcsCiAgICJpIjogImJhaXhvIgogIH0KIF0KfQ==" download>baixe o demo.tatuape</a> e abra no bloco de notas. Trocar uma nota é trocar um número.</p>
+      </div>
+    </section>
+
+
+    <!-- ================= ESCUTA CEGA ================= -->
+    <section id="escuta-cega">
+      <div class="wrap">
+        <h2>Escuta cega: qual é o menor arquivo?</h2>
+        <p class="lede">A mesma experiência feita com Julio Cesar Campos Machado em 23/12/2026, agora com você. Cinco áudios do mesmo trecho de 45 segundos, embaralhados: o original da grade da Rádio Tatuapé FM e versões comprimidas em tamanhos bem diferentes — um deles está repetido, escondido. Ouça no mesmo volume, dê nota de 1 a 5 para cada um e só depois revele a chave.</p>
+        <div class="blind-grid">
+          <article class="blind-card">
+            <div class="letter">Áudio A</div>
+            <audio controls preload="none" src="escuta-cega/audio-A.mp3"></audio>
+            <div class="rate-label">Sua nota, de 1 a 5<br>(5 = uso no carro sem reclamar)</div>
+            <div class="rate-row"><button class="rate-btn" type="button" data-audio="A" data-note="1" aria-label="Nota 1 para o áudio A">1</button><button class="rate-btn" type="button" data-audio="A" data-note="2" aria-label="Nota 2 para o áudio A">2</button><button class="rate-btn" type="button" data-audio="A" data-note="3" aria-label="Nota 3 para o áudio A">3</button><button class="rate-btn" type="button" data-audio="A" data-note="4" aria-label="Nota 4 para o áudio A">4</button><button class="rate-btn" type="button" data-audio="A" data-note="5" aria-label="Nota 5 para o áudio A">5</button></div>
+          </article>
+          <article class="blind-card">
+            <div class="letter">Áudio B</div>
+            <audio controls preload="none" src="escuta-cega/audio-B.mp3"></audio>
+            <div class="rate-label">Sua nota, de 1 a 5<br>(5 = uso no carro sem reclamar)</div>
+            <div class="rate-row"><button class="rate-btn" type="button" data-audio="B" data-note="1" aria-label="Nota 1 para o áudio B">1</button><button class="rate-btn" type="button" data-audio="B" data-note="2" aria-label="Nota 2 para o áudio B">2</button><button class="rate-btn" type="button" data-audio="B" data-note="3" aria-label="Nota 3 para o áudio B">3</button><button class="rate-btn" type="button" data-audio="B" data-note="4" aria-label="Nota 4 para o áudio B">4</button><button class="rate-btn" type="button" data-audio="B" data-note="5" aria-label="Nota 5 para o áudio B">5</button></div>
+          </article>
+          <article class="blind-card">
+            <div class="letter">Áudio C</div>
+            <audio controls preload="none" src="escuta-cega/audio-C.mp3"></audio>
+            <div class="rate-label">Sua nota, de 1 a 5<br>(5 = uso no carro sem reclamar)</div>
+            <div class="rate-row"><button class="rate-btn" type="button" data-audio="C" data-note="1" aria-label="Nota 1 para o áudio C">1</button><button class="rate-btn" type="button" data-audio="C" data-note="2" aria-label="Nota 2 para o áudio C">2</button><button class="rate-btn" type="button" data-audio="C" data-note="3" aria-label="Nota 3 para o áudio C">3</button><button class="rate-btn" type="button" data-audio="C" data-note="4" aria-label="Nota 4 para o áudio C">4</button><button class="rate-btn" type="button" data-audio="C" data-note="5" aria-label="Nota 5 para o áudio C">5</button></div>
+          </article>
+          <article class="blind-card">
+            <div class="letter">Áudio D</div>
+            <audio controls preload="none" src="escuta-cega/audio-D.mp3"></audio>
+            <div class="rate-label">Sua nota, de 1 a 5<br>(5 = uso no carro sem reclamar)</div>
+            <div class="rate-row"><button class="rate-btn" type="button" data-audio="D" data-note="1" aria-label="Nota 1 para o áudio D">1</button><button class="rate-btn" type="button" data-audio="D" data-note="2" aria-label="Nota 2 para o áudio D">2</button><button class="rate-btn" type="button" data-audio="D" data-note="3" aria-label="Nota 3 para o áudio D">3</button><button class="rate-btn" type="button" data-audio="D" data-note="4" aria-label="Nota 4 para o áudio D">4</button><button class="rate-btn" type="button" data-audio="D" data-note="5" aria-label="Nota 5 para o áudio D">5</button></div>
+          </article>
+          <article class="blind-card">
+            <div class="letter">Áudio E</div>
+            <audio controls preload="none" src="escuta-cega/audio-E.mp3"></audio>
+            <div class="rate-label">Sua nota, de 1 a 5<br>(5 = uso no carro sem reclamar)</div>
+            <div class="rate-row"><button class="rate-btn" type="button" data-audio="E" data-note="1" aria-label="Nota 1 para o áudio E">1</button><button class="rate-btn" type="button" data-audio="E" data-note="2" aria-label="Nota 2 para o áudio E">2</button><button class="rate-btn" type="button" data-audio="E" data-note="3" aria-label="Nota 3 para o áudio E">3</button><button class="rate-btn" type="button" data-audio="E" data-note="4" aria-label="Nota 4 para o áudio E">4</button><button class="rate-btn" type="button" data-audio="E" data-note="5" aria-label="Nota 5 para o áudio E">5</button></div>
+          </article>
+        </div>
+        <div class="blind-actions">
+          <button class="btn btn-reveal" id="revealBtn" type="button" disabled>Revelar a chave</button>
+          <span class="blind-status" id="blindStatus">dê nota aos 5 áudios para revelar</span>
+        </div>
+        <div class="reveal" id="revealBox" aria-live="polite">
+          <h3>A chave</h3>
+          <p class="your-notes" id="yourNotes"></p>
+          <table>
+            <thead><tr><th>Áudio</th><th>O que era</th><th>Tamanho real do trecho</th></tr></thead>
+            <tbody>
+              <tr><td><b>A</b></td><td>Opus 32 kbps — o menorzinho</td><td>0,17 MB</td></tr>
+              <tr><td><b>B</b></td><td>Opus 96 kbps</td><td>0,53 MB</td></tr>
+              <tr><td><b>C</b></td><td>Opus 64 kbps</td><td>0,35 MB</td></tr>
+              <tr><td><b>D</b></td><td>Original da grade, MP3 de cerca de 267 kbps</td><td>trecho de cerca de 1,50 MB</td></tr>
+              <tr><td><b>E</b></td><td>Opus 64 kbps de novo — o repetido escondido</td><td>0,35 MB</td></tr>
+            </tbody>
+          </table>
+          <p><b>O veredito do Julio, sem saber qual era qual:</b> “Não vi muita diferença em qualidade.” No áudio B ele sentiu “ambiente diferente”, “pressão no corpo”, e chamou de extraterrestre. No C, justamente o Opus 64, ele disse: “mais brilho, está ótima”, e não conseguiu diferenciar do original.</p>
+          <p><b>A engenharia por trás:</b> zipar música já comprimida quase não reduz — medimos só 0,8% num MP3 da grade. Sem perda de verdade é o FLAC, o “ZIP especializado em áudio”, mas contra um MP3 ele fica maior, porque o MP3 já descartou informação na origem. Não existe compressor sem perda que deixe uma playlist gravada minúscula. O caminho honesto é compressão inteligente que o ouvido aceita: a música inteira caiu de 8,68 MB para 1,96 MB em Opus 64, e outra faixa da grade, de 9,98 MB para 2,25 MB no protótipo .taf de playlist — núcleo pequeno mais a camada de instruções do TAF.</p>
+          <p><b>E a partitura?</b> Essa é a outra engenharia do TAF, e a diferença importa: o MP3 guarda o concerto gravado pelo microfone do estúdio; o TAF puro guarda a partitura — melodia, ritmo, tom, intenção da voz e timbre escritos como instruções — e o aparelho vira o músico que toca na hora. A clareza muda porque é uma nova execução, não a gravação antiga encolhida. Na demo desta página, 5,9 segundos nascidos por instruções couberam em 1.552 bytes.</p>
+          <p>Depois de mais de 40 anos do MIDI, chega o TAF. Criado por <b>Julio Cesar Campos Machado</b> com Muse (Meta AI).</p>
+        </div>
       </div>
     </section>
 
@@ -892,6 +983,46 @@ python3 tatuape.py info demo.tatuape</pre>
       }
       calcRange.addEventListener("input", updateCalc);
       updateCalc();
+
+
+      /* ---------- escuta cega ---------- */
+      (function(){
+        var notes = {};
+        var btn = document.getElementById("revealBtn");
+        var status = document.getElementById("blindStatus");
+        var audios = document.querySelectorAll("#escuta-cega audio");
+        audios.forEach(function(a){
+          a.addEventListener("play", function(){
+            audios.forEach(function(other){ if(other !== a) other.pause(); });
+          });
+        });
+        document.querySelectorAll(".rate-btn").forEach(function(b){
+          b.addEventListener("click", function(){
+            var letter = b.getAttribute("data-audio");
+            notes[letter] = b.getAttribute("data-note");
+            document.querySelectorAll('.rate-btn[data-audio="' + letter + '"]').forEach(function(x){
+              x.classList.toggle("picked", x === b);
+            });
+            var done = Object.keys(notes).length;
+            if(done >= 5){
+              btn.disabled = false;
+              status.textContent = "notas completas — pode revelar";
+            } else {
+              status.textContent = "faltam " + (5 - done) + " nota(s) para revelar";
+            }
+          });
+        });
+        btn.addEventListener("click", function(){
+          var box = document.getElementById("revealBox");
+          document.getElementById("yourNotes").textContent =
+            "Suas notas: A " + notes.A + " · B " + notes.B + " · C " + notes.C + " · D " + notes.D + " · E " + notes.E +
+            " — C e E eram o mesmo áudio. Suas notas neles bateram?";
+          box.classList.add("open");
+          btn.disabled = true;
+          status.textContent = "chave revelada";
+          box.scrollIntoView({behavior:"smooth", block:"start"});
+        });
+      })();
 
       /* ---------- copy commands ---------- */
       document.getElementById("copyCmd").addEventListener("click", function(){
